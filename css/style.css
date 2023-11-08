@@ -8,16 +8,23 @@ header{
     position:fixed;
     width: 100%;
     background-color: #DABCBC;
+    visibility: show;
 }
-main h1 {
+.title{
+    padding: 0px;
     font-family: 'Lexend', serif;
     color: black;
-    font-size: 50px;
+    font-size: 40px;
+    text-decoration: underline #BB9999 4px;
 }
 .introduccion article{
     display: flex;
-    align-items: center;
+    align-items: start;
     justify-content: start;
+    flex-direction: column;
+    height: auto;
+    gap: 15px;
+    width: 600px;
 }
 .menu-nav{
     display:flex;
@@ -43,8 +50,10 @@ main h1 {
     padding:0px;
 }
 article{
-    padding: 10px 20px;
+    padding: 0px;
+    
 }
+
 .menu-nav article ul {
     list-style: none;
     color:white;
