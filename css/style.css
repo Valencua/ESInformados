@@ -8,23 +8,40 @@ header{
     position:fixed;
     width: 100%;
     background-color: #DABCBC;
-    visibility: show;
 }
 .title{
     padding: 0px;
-    font-family: 'Lexend', serif;
     color: black;
-    font-size: 40px;
     text-decoration: underline #BB9999 4px;
+    display:flex;
+    place-content: center;
 }
-.introduccion article{
+.title h1{
+    font-family: 'Lexend', serif;
+    margin:0px;
+    text-align: center;
+    font-size: 40px;
+}
+.introduccion, .introduccion article{
     display: flex;
-    align-items: start;
-    justify-content: start;
+    place-content: center;
     flex-direction: column;
     height: auto;
-    gap: 15px;
     width: 600px;
+    padding:0;
+}
+.introduccion article p {
+    text-align: center;
+    width: 400px;
+    margin:0px;
+    margin-left: 90px;
+    margin-top:36px;
+    font-size: 20px;
+    border-radius: 40px;
+    padding: 10px;
+    background: #E3C0C0;
+    box-shadow: 4px 4px 4px 0px rgba(0, 0, 0, 0.30);
+    font-family: 'Inter';
 }
 .menu-nav{
     display:flex;
