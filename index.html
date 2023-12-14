@@ -12,10 +12,9 @@
     <link rel="stylesheet" href="css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital@1&display=swap" rel="stylesheet">
-    <script src="https://code.jquery.com/jquery-3.6.4.slim.min.js" integrity="sha256-w6s8q7FsalA9bdjQ00bq3iRqG3llFgsHEB1e5vL+KcE=" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-</head>
+   </head>
 <body>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
     <header class="container-fluid shadow fixed-top p-2">
@@ -34,16 +33,16 @@
                         <a class="nav-link bar" aria-current="page" href="#"><span class="barritas">|</span>Home</a>
                       </li>
                       <li class="nav-item">
-                        <a class="nav-link bar"><span class="barritas">|</span>About Us</a>
+                        <a class="nav-link bar" aria-current="page" href="#1" data-bs-target="#1"><span class="barritas">|</span>ESI</a>
                       </li>
                       <li class="nav-item">
                         <a class="nav-link bar" aria-current="page" href="#2" data-bs-target="#2"><span class="barritas">|</span>Fuentes</a>
                       </li>
                       <li class="nav-item">
-                        <a class="nav-link bar" aria-current="page" href="#1" data-bs-target="#1"><span class="barritas">|</span>ESI</a>
+                        <a class="nav-link bar" aria-current="page" href="#3" data-bs-target="#3"><span class="barritas">|</span>About Us</a>
                       </li>
                       <li>
-                        <a class="nav-link contactUs" href="#">Contact Us</a>
+                        <a class="nav-link contactUs" aria-current="page" href="#4" data-bs-target="#4">Contact Us</a>
                       </li>
                     </ul>
                     
@@ -57,29 +56,34 @@
       <div class="padre">
         <section class="contenedor1">
             <article class="introduccion">
+              <section class="home">
                 <article class="title">
                     <h1>Educación Sexual Integral</h1>
                 </article>
                 <article>
                     <p>Explora dentro del mundo del conocimiento sobre la ESI conformada por sus principales pilares: el cuidado del cuerpo y la salud, la valoración de la afectividad, la garantización de la equidad de género, el respeto hacia la diversidad y el ejercer los derechos.</p>
                 </article>
+              </section>
+                <article class="padre-imagen">
+                  <img src="img/klipartz.com.png" style="width: 400px;">
+                </article>
             </article>
         </section>
-        <section class="contenedor2">
-          <article class="padre-hijo1 titulo" id="1">
+        <section class="contenedor2" id="1">
+          <article class="padre-hijo1 titulo" >
             <h1>¿QUÉ ES LA ESI? </h1>
           </article>
           <article class="padre-hijo2 hsr">
             <hr>
           </article>
           <article class="padre-hijo3 texto" >
-            <article class="background">
+            <article class="background2">
               <p>La ESI se trata de un espacio sistemático de enseñanza y aprendizaje que comprende contenidos de distintas áreas curriculares, adecuados a las edades y etapas de desarrollo de las personas visualizando cada uno de sus pilares.</p>
-              <a class="vermas" href="#">Ver más</a>
+              <a class="vermas" href="#" data-bs-toggle="modal" data-bs-target="#myModal">Ver más</a>
             </article>
           </article>
           <article class="padre-hijo4 imagen">
-            <img src="img/diversidad.png" style="width: 500px;">
+            <img src="img/diversidad.png" style="width: 400px;">
           </article>  
         </section>
         <section class="contenedor3" id="2">
@@ -90,19 +94,83 @@
             <hr>
           </article>
           <article class="padre-hijo3 texto" >
-            <article class="background tp">
+            <article class="background3 tp">
               <p>¿Captamos tu interés por la ESI? A continuación podrás encontrar fuentes de información donde podrás encontrar datos de todo tipo y lo que necesitas saber:</p>
               <p>Haz click en <a class="fuente" href="https://www.educ.ar/recursos/151951/educacion-sexual-integral-materiales-para-docentes-y-directi" target="_blank">educ.ar</a> para acceder a la página que contiene información de forma ordenada según tu nivel de educación.</p>
               <p>A su vez contamos con el siguiente <a class="fuente" href="https://padlet.com/direccionesi/materiales-esi-p87h8hkqif0gqilc" target="_blank">padlet</a> con todo estilo de recurso que precises.</p>
             </article>
           </article>
           <article class="padre-hijo4 imagen">
-            <img src="img/Investigar.png" style="width: 500px;">
+            <img src="img/Investigar.png" style="width: 400px;">
           </article>
-         </section>
+        </section>
+        <section class="contenedor4" id="3">
+          <article class="padre-hijo1 titulo">
+            <h1>SOBRE NOSOTROS </h1>
+          </article>
+          <article class="padre-hijo2 hsr">
+            <hr>
+          </article>
+          <article class="padre-hijo3 texto" >
+            <article class="background3 tp">
+              <p id="parrafo-cont4">Somos un grupo de personas el cual busca crear un sitio donde las personas puedan aprender y comprender más sobre ESI. </p>
+              <a class="vermas" href="#" data-bs-toggle="modal" data-bs-target="#myModal2">Ver más</a>
+            </article>
+          </article>
+          <article class="padre-hijo4 imagen">
+            <img src="img/Grupo_de_personas.png" style="width: 500px;">
+          </article>
+        </section>
       </div>
     </main>
-    <footer>
+    <footer id="4">
+      <article class="info">
+        <h2>Contactos</h2>
+        <article class="iconos">
+          <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAAAXNSR0IArs4c6QAAAi9JREFUWEftV9tNBDEQm6sEqASoBKgEqASoBKgEqARkaY2s2cwju4Dug0in091mMx7bmUwOdmTjcGR47B9Qpchehk7N7MLMTszsYwn2bmYvVeDo+RZAAHFlZndJUIJ6NbPHGXAzgADkYWHExwAAfDAHHx34/6bLWhcQZHmWKAiCzMGAl4cynpvZtciI+fcVWx1AWBTMcECqcuFlMsAhEbJWvlsBUmamqJcEvOdSUBkgLPQmlJ9VdBfPb5eNkCaWAQLVYAjj0nkF/9PIXZy6KfDuMMEIkErlKSZQmBlAZ4ayjp23KgkRIJgYZvaZeIN75jrg0oQiQPAOskEGyISDQPnbP+8AIvtD2SJAn8vKnlb1FaZsAaSyrRgeAVL/wHjIhMNLVpWNiDEqsPLRaEEN6p//VCkg06ualDEUbU0FvEUysEaGWoCUBS8ZJWCRw+9R5a3qVOTRYceYmk7OKG1BwCYMim/dRWDwKfFhy0OISY0zSUZ9EYolqzvZzGrZyjLRLtFzpzrDVL7RrvJJpclGgMoS7yJHXWTGzrDKdw7XmTOLHSO+fW+tSYZrZoCi46NzPIzmZN3D9/wMULg1JxH5Xnx4ynPNCNCoWtMneLfbwnrDl4W0036wtigxUZNPD7HB1xtIykzFEP3j1eFVp/s/5mnRLNUeMeQPUHZ1lInSQVZ/B9NiGF2TUlDR4QrKfckfLaTbHNdp3NMw/vQqXdK+Z8LWBmtPzGnJfi1YZ+GjY+gLae6eJfvW/s4AAAAASUVORK5CYII="/>
+          <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAAAXNSR0IArs4c6QAAAjBJREFUWEftl0FKgzEQhV8voUv1JOrWC4hu1LWHUO/gXt15AEEQQT2Ea/UkyicZmP5/MsnfRuyigdJCk8mbNy8vk5lWbMxWDI/WgGoVmcLQdgq2J2mrFjj9/yXpU9Jr4/ymkgHgQhLfywyA3Uq6ioJEDMHITQEIwVuGsernwtZZYm4UIwL04sAQ5C5R3wrGNgMU7J4M4u3nMioBOk3ssOayRnMLVZIABijiMWCJEs6NEqCPFABmspk0gmDtsaRNSQ+SnpwMYHqnFdB3lEUjGKadS7pO8x8lHUjy7I8IyTHkF5BBpBlOH6WwD4y+uVIcSrpPgNAgsdET+mTA4Jwl1ACVShqdQDYiCTbj+0jShqR3Sc8JPJLI6jO3IVkjvGyNBxna5ojTWDK/Yj3CzZmiSWJ0YBYB5O0gdwItIQM7Eq6kboC8vkb1d2L383LHuxsgnJvNSuX0B9CYzFlHN0DmT2iGzKMRabEbIMu6xb0jNrsDanHwiM1ugGpitRLW5nUD5A2x1N94MCUmuwGCAUCZ05rXsDEAAeN7oJI1TAJkGUZHm00ReK4BM5All+b/4uWdc2p/+UWXqzVeu4PLlUSiNtXHH5lmDpAvSeTGE7qQualhN1G6zSOXXRSIrfN3YVM/xMK/aGGJa2bJ70ktLAt8JqaLSW+sREmXJt+Ot2/KfalaXh7RCcy1JL/xW16u9kj894fiULy+d259ShODHrvrU3rZUzVpfUvJJgVcdvIaUI3BH13JqiUduHIGAAAAAElFTkSuQmCC"/>
+          <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAAAXNSR0IArs4c6QAAAVtJREFUWEftl9FtAjEQRIdOQiekk1AJUEmSSpJOQiegh+TTZmW8vrMvukjeL4Tt9Xhmdu3baWOx2xgeDUCRIoOhJQydJL1JeokWN45fJX1I+pTE70d4yQBzbtxo7nL2uzwDdJubrcN82NnXAGLSRGWHjX0Ke/hJKS+ZnfQt6bgCKLz5LulgEFYBSvNfJQGuRwDiK5NoFiDWY7xf1bAAXalgqgDhH1v6LRLCipXI564ChKm91iRCwlqzA4Ic/mDkmG3qhDpHNWanqZUi5xfbcxYDYtPcSUu+8hKRwxdHEyASQjsblXyVK+ln3msGlOTBE9x1Njg94UsaMGmsuTGWniY1F3DUv7oxlE6a8xVjVCCmj5ppd0DJV7Y1lCRaVTKfHLYwdNQK7LpVGFpwg0xLBqCIvf/J0M8fPO49c8Un7OYe+aBPfWXtz6D08Ju+OPhjfLlGpTcYGgxFDETjd7HiWyWGRNr7AAAAAElFTkSuQmCC"/>
+          <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAAAXNSR0IArs4c6QAAAcFJREFUWEftl4FNxDAMRf9NAkwCTAJMAkwCTAJMApuAnlRXburE6ZWeDqmWTlWvTvryYzvuQWdmhzPj0Q6U7ciu0BYK3Uu6kPScTP4o6U3Sdwbhn/duGRDXkm4kXQ4TPEh6He75z7+Y+/fB70MSvy64DAgQVmoQSxYb+RoYCwmtBQTE11qCYDxK3ta2sgX0IgmFtrCnWgzWgLZSxy/uKlKpBrSlOgZFHJEYE4uATqGOQcxUioDIKvb4FGalY3xXBERm/VWaZ4uiDJBxVaBsu3yBI85q4L1+gEy2rVSINOdFkVE/GOwtUrPXz+aZbFsJ1IqfqHZEC+j16wLi/OG8imwWgEPhLBXt9QvTv1TopxGFUd2IFI0Uaik/CewlQLD61aOknejlOrxfKy4ZN4m5pUA2AdesNFg70uM3JssxQFltWfq8qdApi6KBHwXEIILaOsZsG7xKjPvsrW/R0VE76a36cgXozrWvFlOA8xwDAphW18lzevOx/a21HygRHQ1RFW7FjPXWpaLMQyYa/DhH1lMDRg2xYlnt9BpUvgat6qn9OwDiqyP79KlxoTZfHTNFygGZQktTeLX/DpRJuCv07xT6BcdsZyVy8YOkAAAAAElFTkSuQmCC"/>
+        </article>
+      </article>
+      <article class="info">
+        <h2>Integrantes</h2>
+        <p class="integrantes">Integrantes: Dante Sandoval, Felipe Schweitzer, Joaquina Mlot, Valentina Grobly, Melody Muñoz y Brandon Misme.</p>
+      </article>
+      <article class="info">
+        <h2>Curso</h2>
+        <p class="curso">AprendeProgramando<br>
+          Desarrollo Web 1</p>
+      </article>
     </footer>
+    <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <!-- El Modal -->
+            <p>La ESI se trata de un espacio sistemático de enseñanza y aprendizaje que comprende contenidos de distintas áreas curriculares, adecuados a las edades y etapas de desarrollo de las personas visualizando cada uno de sus pilares: cuidar el cuerpo y la salud, valorar la afectividad, garantizar la equidad de género, respetar la diversidad y ejercer los derechos.</p>
+            <img class="imagen4" src="img/image 4.png">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="myModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <!-- El Modal -->
+            <p>Somos un apasionado grupo de seis estudiantes comprometidos con promover el conocimiento y la conciencia sobre la importancia de la ESI en nuestra sociedad. Nos inspiramos a realizar este proyecto gracias al curso que estamos llevando a cabo "AprendeProgramando" donde nos enseñaron para poder tener la capacidad de hacer una página, y lograr brindar una solución a una problemática.</p>
+            <img class="imagen5" src="img/image 5.png">
+          </div>
+        </div>
+      </div>
+    </div>
 </body>
+<script src="js/modals.js"></script>
 </html>
